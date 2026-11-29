@@ -16,7 +16,7 @@
 
 ## Investigar, conectar evidencia y comprender decisiones
 
-Trabajo en la intersección entre **Estado, mercados y sociedad**, combinando experiencia institucional, análisis regulatorio, infraestructura digital y datos territoriales. He trabajado en **SUBTEL, el Senado de Chile y FOSIS**, y en consultoría estratégica de asuntos públicos.
+Trabajo en la intersección entre **Estado, mercados y sociedad**, combinando experiencia institucional, análisis regulatorio, infraestructura digital y datos territoriales. He trabajado en **SUBTEL, el Senado de Chile y FOSIS**, y en consultoría estratégica de asuntos públicos. Actualmente trabajo en Issue Management Chile, con foco en mercados regulados, seguimiento legislativo y análisis de políticas públicas.
 
 Este GitHub reúne **investigaciones abiertas, aplicaciones interactivas y recursos reproducibles**. Los resultados públicos mantienen sus fuentes y límites metodológicos identificados; no se incluyen antecedentes confidenciales de clientes.
 
@@ -50,6 +50,20 @@ Comparación de vehículos y costos energéticos con datos oficiales y supuestos
 [**Abrir RINDELAB ↗**](https://selguetagodoy.github.io/rindelab/) · [Código y documentación](https://github.com/selguetagodoy/selguetagodoy.github.io/tree/main/rindelab) · [Fuentes y metodología](https://selguetagodoy.github.io/rindelab/metodologia.html)
 
 
+### 04 / HealthScope Chile
+**Salud · Regulación sanitaria · Datos públicos**
+
+Observatorio independiente de inteligencia sanitaria y farmacéutica: seguimiento normativo y legislativo, GES, Ley Ricarte Soto, medicamentos, compras públicas, presupuesto e indicadores. Distingue información editorial verificada de capturas pendientes de revisión.
+
+[**Abrir HealthScope Chile ↗**](https://selguetagodoy.github.io/healthscope/) · [Repositorio, fuentes y metodología](https://github.com/selguetagodoy/healthscope)
+
+### 05 / TechScope Chile
+**Tecnología · Regulación · Economía digital**
+
+Observatorio de información pública sobre tecnología en Chile: radar normativo y legislativo, estadísticas, visualización territorial, licitaciones TIC y reportes periódicos. Arquitectura estática con conectores Python y automatización mediante GitHub Actions. El repositorio contiene el proyecto; la disponibilidad del sitio y la cobertura de fuentes dependen del despliegue y de las capturas efectivas.
+
+[**Explorar código y documentación ↗**](https://github.com/selguetagodoy/techscope-chile)
+
 ## Investigación y datasets citables
 
 - **[Latin America Digital Infrastructure](https://selguetagodoy.github.io/dataset-latin-america-digital-infrastructure.html)** — infraestructura digital, cloud, IXPs y energía en ocho mercados. [DOI 10.5281/zenodo.22921175](https://doi.org/10.5281/zenodo.22921175)
@@ -74,7 +88,7 @@ Más de **13 años de experiencia** en asuntos públicos, asesoría legislativa,
 <details>
 <summary><strong>English · Research profile</strong></summary>
 
-Sociologist and public-affairs consultant with two master's degrees in urban/regional project management and political communication/public affairs. My work spans regulatory affairs, public policy, digital infrastructure, telecommunications, digital inclusion and territorial research in Chile and Latin America. This portfolio features public-source, documented research and citable outputs. Client-confidential work is excluded.
+Sociologist and public-affairs consultant with two master's degrees in urban/regional project management and political communication/public affairs. My work spans regulatory affairs, public policy, digital infrastructure, telecommunications, digital inclusion and territorial research in Chile and Latin America. My independent digital observatories include HealthScope Chile (health policy and pharmaceutical intelligence) and TechScope Chile (technology, regulation and the digital economy). This portfolio features public-source, documented research and citable outputs. Client-confidential work is excluded.
 
 **Explore:** [Professional bio](https://selguetagodoy.github.io/bio-en.html) · [Research](https://selguetagodoy.github.io/investigacion.html) · [Open data](https://selguetagodoy.github.io/datos-abiertos.html)
 
