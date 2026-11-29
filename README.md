@@ -60,9 +60,9 @@ Observatorio independiente de inteligencia sanitaria y farmacéutica: seguimient
 ### 05 / TechScope Chile
 **Tecnología · Regulación · Economía digital**
 
-Observatorio de información pública sobre tecnología en Chile: radar normativo y legislativo, estadísticas, visualización territorial, licitaciones TIC y reportes periódicos. Arquitectura estática con conectores Python y automatización mediante GitHub Actions. El repositorio contiene el proyecto; la disponibilidad del sitio y la cobertura de fuentes dependen del despliegue y de las capturas efectivas.
+Observatorio de información pública sobre tecnología en Chile: radar normativo y legislativo, estadísticas, visualización territorial, licitaciones TIC y reportes periódicos. Arquitectura estática con conectores Python y automatización mediante GitHub Actions. Publicado mediante GitHub Pages; la cobertura de fuentes depende de las capturas efectivas.
 
-[**Explorar código y documentación ↗**](https://github.com/selguetagodoy/techscope-chile)
+[**Abrir TechScope Chile ↗**](https://selguetagodoy.github.io/techscope-chile/) · [Código y documentación](https://github.com/selguetagodoy/techscope-chile)
 
 ## Investigación y datasets citables
 
